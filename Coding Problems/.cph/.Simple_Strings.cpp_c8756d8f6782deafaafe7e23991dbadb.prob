@@ -1,0 +1,1 @@
+{"name":"Local: Simple_Strings","url":"d:\\Code Forces\\Simple_Strings.cpp","tests":[{"id":1752509967243,"input":"aab\n","output":""},{"id":1752509969929,"input":"caaab\n","output":""},{"id":1752509979224,"input":"zscoder","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Simple_Strings.cpp","group":"local","local":true}

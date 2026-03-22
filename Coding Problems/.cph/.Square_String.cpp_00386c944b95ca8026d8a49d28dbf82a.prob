@@ -1,0 +1,1 @@
+{"name":"Local: Square_String","url":"d:\\Code Forces\\Square_String.cpp","tests":[{"id":1746637591247,"input":"10\na\naa\naaa\naaaa\nabab\nabcabc\nabacaba\nxxyy\nxyyx\nxyxy\n","output":"NO\nYES\nNO\nYES\nYES\nYES\nNO\nNO\nNO\nYES\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Square_String.cpp","group":"local","local":true}

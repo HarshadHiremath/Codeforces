@@ -1,0 +1,1 @@
+{"name":"Local: ABCD","url":"d:\\Code Forces\\ABCD.cpp","tests":[{"id":1720865450611,"input":"1\n3\n33\n62\n122\n63\n65\n39\n662\n9\n-1","output":"33\n62\n122\n65\n662\n9"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\ABCD.cpp","group":"local","local":true}

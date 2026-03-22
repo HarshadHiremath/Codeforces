@@ -1,0 +1,1 @@
+{"name":"Local: Interesting_Ratio","url":"d:\\Code Forces\\Interesting_Ratio.cpp","tests":[{"id":1742920300935,"input":"4\n5\n10\n34\n10007\n","output":"4\n11\n49\n24317\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Interesting_Ratio.cpp","group":"local","local":true}

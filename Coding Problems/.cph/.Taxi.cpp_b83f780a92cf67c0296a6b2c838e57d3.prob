@@ -1,0 +1,1 @@
+{"name":"Local: Taxi","url":"d:\\Code Forces\\Taxi.cpp","tests":[{"id":1718975850674,"input":"5\n1 2 3 3 4\n","output":"4"},{"id":1718975862652,"input":"8\n1 1 2 2 3 3 4 4","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Taxi.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: Gravity_Flip","url":"d:\\Code Forces\\Gravity_Flip.cpp","tests":[{"id":1717352153032,"input":"4\n3 2 1 2","output":"1 2 2 3 "},{"id":1717352171655,"input":"3\n2 3 8","output":"2 3 8"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Gravity_Flip.cpp","group":"local","local":true}

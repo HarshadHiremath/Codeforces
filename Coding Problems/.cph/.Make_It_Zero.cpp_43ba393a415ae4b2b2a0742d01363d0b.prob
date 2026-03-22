@@ -1,0 +1,1 @@
+{"name":"Local: Make_It_Zero","url":"d:\\Code Forces\\Make_It_Zero.cpp","tests":[{"id":1752424023283,"input":"1\n4\n1 2 3 4","output":""},{"id":1752424034767,"input":"1\n5 \n1 2 3 4 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Make_It_Zero.cpp","group":"local","local":true}

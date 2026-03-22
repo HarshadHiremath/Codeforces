@@ -1,0 +1,1 @@
+{"name":"Local: Pangram","url":"d:\\Code Forces\\Pangram.cpp","tests":[{"id":1717260278020,"input":"35\nTheQuickBbrownFoxJumpsOverTheLazyDog","output":"YES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Pangram.cpp","group":"local","local":true}

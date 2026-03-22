@@ -1,0 +1,1 @@
+{"name":"Local: Twins","url":"d:\\Code Forces\\Twins.cpp","tests":[{"id":1718686432279,"input":"2\n3 3\n","output":"2"},{"id":1718686437589,"input":"3\n2 1 2\n","output":"2"},{"id":1718686544816,"input":"5\n4 2 2 2 2","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code Forces\\Twins.cpp","group":"local","local":true}
